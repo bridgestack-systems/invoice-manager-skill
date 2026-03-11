@@ -1,0 +1,18 @@
+{
+  "skill": "JavaScript",
+  "name": "invoice-manager-skill",
+  "title": "MERN Stack Invoice Management Platform",
+  "description": "A full-stack invoice management system built with React, Node.js, Express, and MongoDB. Features user authentication, company profile management, invoice creation with automatic branding, and a responsive dashboard for tracking invoices.",
+  "tech_stack": [
+    "React.js",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "JWT",
+    "bcrypt",
+    "Tailwind CSS",
+    "JavaScript"
+  ],
+  "built_at": "2026-03-11T14:02:58.941318",
+  "built_by": "portfolio-agent"
+}
